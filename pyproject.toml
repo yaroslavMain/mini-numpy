@@ -1,0 +1,7 @@
+[project]
+name = "mini-numpy"
+version = "0.1.0"
+description = "Mini-numpy library"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
