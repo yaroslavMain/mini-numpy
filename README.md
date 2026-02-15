@@ -21,7 +21,7 @@ operations.
 ```bash
 # Clone the repository
 git clone https://github.com/yaroslavMain/mini-numpy
-cd mini_numpy
+cd mini-numpy
 ```
 
 ## Usage
