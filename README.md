@@ -119,7 +119,6 @@ class Perceptron:
         self.lr = lr
         self.epochs = epochs
         self.weights = mn.Array([0.0] * n_features, shape=(1, n_features))
-        self.bias = 0.0
 
     def predict(self, x: mn.Array):
         z = self.weights @ x
@@ -133,7 +132,6 @@ class Perceptron:
                 if error != 0:
                     update = X[i] * self.lr * error
                     self.weights += update.T
-                    self.bias += self.lr * error
 ```
 
 ## Project Structure

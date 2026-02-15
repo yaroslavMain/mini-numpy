@@ -13,7 +13,6 @@ class Perceptron:
         self.lr = lr
         self.epochs = epochs
         self.weights = mn.Array([0.0] * n_features, shape=(1, n_features))
-        self.bias = 0.0
 
     @staticmethod
     def activation(num: float):
@@ -42,7 +41,6 @@ class Perceptron:
                 # Update model
                 update = x_i * self.lr * error
                 self.weights += update.T
-                self.bias += self.lr * error
 
 
 # XOR
